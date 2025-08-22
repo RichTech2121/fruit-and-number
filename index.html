@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fruit & Number Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Fruit & Number Analyzer</h1>
+
+    <!-- User Name and Number -->
+    <section>
+      <h2>Step 1: Enter Details</h2>
+      <label>Name: <input type="text" id="userName"></label><br>
+      <label>Number: <input type="number" id="userNumber"></label><br>
+      <button onclick="analyzeNumber()">Analyze Number</button>
+      <div id="numberResults"></div>
+    </section>
+
+    <!-- Sentence Analysis -->
+    <section>
+      <h2>Step 2: Sentence Converter</h2>
+      <label>Enter a sentence: <input type="text" id="userSentence"></label>
+      <button onclick="convertSentence()">Convert</button>
+      <div id="sentenceResults"></div>
+    </section>
+
+    <!-- Fruits -->
+    <section>
+      <h2>Step 3: Favorite Fruits</h2>
+      <label>Fruit 1: <input type="text" id="fruit1"></label><br>
+      <label>Fruit 2: <input type="text" id="fruit2"></label><br>
+      <label>Fruit 3: <input type="text" id="fruit3"></label><br>
+      <button onclick="displayFruits()">Show Fruits</button>
+      <div id="fruitResults"></div>
+    </section>
+
+    <!-- Greeting -->
+    <section>
+      <h2>Step 4: Greeting</h2>
+      <button onclick="greet()">Greet Me</button>
+      <div id="greetMessage"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
